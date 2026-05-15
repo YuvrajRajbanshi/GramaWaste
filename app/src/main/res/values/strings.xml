@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Waste Tracker</string>
+    <string name="splash_subtitle">Smart Waste Collection Tracking</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register">Create Account</string>
+    <string name="back">Back</string>
+
+    <!-- Main Screen -->
+    <string name="live_tracking">Live Tractor Tracking</string>
+    <string name="report_blackspot">Report Blackspot</string>
+    <string name="waste_guide">Waste Guide</string>
+    <string name="ai_classify">AI Waste Classification</string>
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="logout">Logout</string>
+
+    <!-- Blackspot Report -->
+    <string name="select_image">Select Image</string>
+    <string name="description">Description</string>
+    <string name="severity">Severity</string>
+    <string name="fetching_location">Fetching location...</string>
+    <string name="submit_report">Submit Report</string>
+
+    <!-- AI Classification -->
+    <string name="classify_waste">Classify Waste</string>
+    <string name="results">Results</string>
+    <string name="select_image_to_classify">Select an image to classify waste</string>
+
+    <!-- General -->
+    <string name="app_logo">App Logo</string>
+    <string name="image_preview">Image Preview</string>
+    <string name="blackspot_image">Blackspot Image</string>
+    <string name="waste_image">Waste Image</string>
+    <string name="google_maps_api_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+
+</resources>

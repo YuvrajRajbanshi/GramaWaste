@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Internet & Location Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Camera & Storage -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+
+    <!-- Notifications -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Services -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GramaWasteTracker"
+        tools:targetApi="31">
+
+        <!-- Splash Activity (Entry Point) -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GramaWasteTracker.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".activities.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Tractor Tracking Activity -->
+        <activity
+            android:name=".activities.TractorTrackingActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Blackspot Report Activity -->
+        <activity
+            android:name=".activities.BlackspotReportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Admin Dashboard Activity -->
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Waste Guide Activity -->
+        <activity
+            android:name=".activities.WasteGuideActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- AI Classification Activity -->
+        <activity
+            android:name=".activities.AIClassificationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.GramaWasteTracker" />
+
+        <!-- Firebase Cloud Messaging Service -->
+        <service
+            android:name=".services.GramaMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- Location Tracking Service -->
+        <service
+            android:name=".services.LocationTrackingService"
+            android:exported="false"
+            android:foregroundServiceType="location" />
+
+        <!-- Google Maps Metadata -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_api_key" />
+
+    </application>
+
+</manifest>

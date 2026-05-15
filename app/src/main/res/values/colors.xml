@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="accent">#FF6F00</color>
+
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="gray">#999999</color>
+    <color name="dark_gray">#666666</color>
+    <color name="light_gray">#EEEEEE</color>
+
+    <color name="error">#D32F2F</color>
+    <color name="success">#388E3C</color>
+    <color name="warning">#F57C00</color>
+
+    <!-- Status Colors -->
+    <color name="status_open">#2196F3</color>
+    <color name="status_assigned">#FF9800</color>
+    <color name="status_resolved">#4CAF50</color>
+
+    <!-- Waste Type Colors -->
+    <color name="waste_dry">#8D6E63</color>
+    <color name="waste_wet">#4DB6AC</color>
+</resources>
